@@ -37,7 +37,7 @@
     { id: 'black-friday', month: 11, day: 27, label: '🖤 Black Friday no Empório A.R Beauty — não perca!', emoji: '🖤' },
     { id: 'cyber-monday', month: 11, day: 30, label: '💻 Cyber Monday no Empório A.R Beauty!', emoji: '💻' },
     // Natal: 01/12 → 30/12 (âncora 25/12 → 24 dias antes, 5 dias depois)
-    { id: 'natal', month: 12, day: 25, daysBefore: 24, daysAfter: 5, label: '🎄 Feliz Natal no Empório A.R Beauty!', emoji: '🎄' },
+    { id: 'natal', month: 12, day: 25, daysBefore: 24, daysAfter: 2, label: '🎄 Feliz Natal no Empório A.R Beauty!', emoji: '🎄' },
     { id: 'vira-ano', month: 12, day: 31, daysBefore: 0, daysAfter: 0, label: '🎆 Réveillon — Empório A.R!', emoji: '🎆' },
   ];
 
