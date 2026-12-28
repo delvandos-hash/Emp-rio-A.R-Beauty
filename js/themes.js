@@ -5,7 +5,7 @@
  * Regras:
  * - Feriados / datas institucionais: só no dia (daysBefore:0, daysAfter:0)
  * - Datas de impacto comercial: janela (padrão 3 antes → 2 depois, ou sobrescrita)
- * - Natal: 01/12 até 30/12 (mês comercial de Natal)
+ * - Natal: 01/12 até 27/12 (mês comercial de Natal)
  */
 (function () {
   'use strict';
